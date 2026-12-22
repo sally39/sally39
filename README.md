@@ -16,7 +16,7 @@
     I'm a Computer Science Engineer with hands-on experience building intelligent systems — from fine-tuning transformer models and architecting RAG pipelines with vector search, to deploying real-time data systems with Kafka, Spark, and Kubernetes.
   </p>
   <ul>
-    <li>🧠 Currently working on <b>Agentic AI for Automated Compliance & Policy Enforcement</b> — modular agents for policy evaluation, remediation, and audit reporting orchestrated via Kubernetes</li>
+    <li>🧠 Currently worked on <b>Agentic AI for Automated Compliance & Policy Enforcement</b> — modular agents for policy evaluation, remediation, and audit reporting orchestrated via Kubernetes</li>
     <li>📄 Built <b>Intelligent Document Processing</b> using LayoutLMv3 for enterprise invoice field extraction with bounding-box preprocessing and Kubernetes-based inference deployment</li>
     <li>🍽️ Architected a <b>RAG-Based Recipe Generator (ChefGPT)</b> using FAISS vector search, Sentence Transformers, and Google Gemini API with structured prompt engineering to reduce hallucination</li>
     <li>🔐 Developed an <b>AI-Powered Threat Detection System</b> using TensorFlow, supervised learning and anomaly detection for real-time cybersecurity threat classification</li>
